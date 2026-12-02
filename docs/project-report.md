@@ -4,14 +4,14 @@ Date: **2026-12-02**. Level 4 — Full-Stack Engineering. Product label: **Form 
 
 ## Delivery status
 
-**PARTIAL — local implementation and verification passed; source publication and matching CI pending.** Personal learning remains pending. The project is not Completed.
+**Implemented — PASS for implementation, local verification and source publication with matching CI.** Personal learning remains pending. The project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/036-mini-e-commerce-platform`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository | [davidkairu1999/036-mini-e-commerce-platform](https://github.com/davidkairu1999/036-mini-e-commerce-platform) |
+| Verified application commit | [`aad8db8d14326b85a1a64779a8009621191bda23`](https://github.com/davidkairu1999/036-mini-e-commerce-platform/commit/aad8db8d14326b85a1a64779a8009621191bda23) |
+| Matching successful workflow | [Full-stack verification — run 46964674587](https://github.com/davidkairu1999/036-mini-e-commerce-platform/actions/runs/46964674587) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / walkthrough / independent change | Pending |
 
 ## Implementation and architecture
@@ -31,7 +31,7 @@ One write transaction validates stock, calculates authoritative totals, decremen
 | Frontend quality/build/audit | Reproducible npm install, lint, strict TypeScript and production build passed; npm audit reported zero known vulnerabilities |
 | Actual browser workflows | Eight passed in 8.2 seconds: catalog/cart persistence, real committed-response loss and exact retry, order history, concurrent last-unit stock and revision/key conflicts, network recovery |
 | Responsive/accessibility/screenshots | 375/768/1440 widths passed axe with zero violations, keyboard/focus, no document overflow/page errors; all three actual screenshots visually reviewed |
-| Published source and matching CI | Pending |
+| Published source and matching CI | Passed at the verified application commit; all 59 remote file blobs matched, clean synchronized tree; successful logs confirm 81 backend / 47 frontend / eight browser tests and audits/package checks |
 
 No unexecuted check is claimed as passing. See [verification](verification.md) for evidence and [demonstration](demo.md) for reproducible fixture expectations.
 
@@ -50,6 +50,6 @@ No unexecuted check is claimed as passing. See [verification](verification.md) f
 
 The independent challenge is **simulated cancellation with transactional stock restoration and repeat-safe status transitions**. It remains unimplemented. Personal documentation review, walkthrough and independent change remain pending.
 
-Draft résumé evidence, supported by local execution: “Built a React/TypeScript and FastAPI storefront with exact USD totals, revisioned SQLite carts, atomic stock checkout and replay-safe order creation; verified with 81 backend, 47 frontend and eight real browser tests, including a lost-response retry and concurrent last-unit checkout.”
+Résumé evidence, supported by verified implementation and publication: **Built and published a React/TypeScript and FastAPI storefront with exact USD totals, revisioned SQLite carts, atomic stock checkout and replay-safe order creation; verified with 81 backend, 47 frontend and eight real browser tests, including a lost-response retry, concurrent last-unit checkout and successful CI.**
 
-Source publication remains pending at this record. Do not infer independently completed learning from the delivered implementation.
+Do not infer independently completed learning from the delivered implementation. The [release checkpoint](release.md) records the immutable application revision; the final documentation-checkpoint SHA and subsequent shared integration evidence belong in the consolidated batch report after their own verification.

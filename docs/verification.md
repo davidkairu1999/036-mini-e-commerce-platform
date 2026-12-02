@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. All local implementation checks passed; source publication and matching CI remain pending. Products, inventory and orders are fictional, and tests use isolated local databases. No payment details or actual purchases are involved.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has a matching successful CI run. Products, inventory and orders are fictional, and tests use isolated local databases. No payment details or actual purchases are involved.
 
 | Check | Actual result |
 | --- | --- |
@@ -40,8 +40,11 @@ Coverage measures executed code, not correctness. Dependency audits concern know
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/036-mini-e-commerce-platform](https://github.com/davidkairu1999/036-mini-e-commerce-platform), verified public owner and `main` |
+| Verified application commit | [`aad8db8d14326b85a1a64779a8009621191bda23`](https://github.com/davidkairu1999/036-mini-e-commerce-platform/commit/aad8db8d14326b85a1a64779a8009621191bda23); all 59 remote file blobs matched local source/screenshots, with a clean synchronized tree |
+| Matching successful CI | [Full-stack verification — run 46964674587](https://github.com/davidkairu1999/036-mini-e-commerce-platform/actions/runs/46964674587) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+The matching CI logs confirm 81 pytest tests in 3.00 seconds, 47 Vitest tests and eight Playwright tests in 11.3 seconds, clean dependency audits, package builds and installed-wheel verification including restart persistence. The 8.2-second browser timing above describes the separate local run. CI checked 15 Python files, including the root safeguard script; the local backend check covered 14 files. See [release evidence](release.md) for the distinction between the verified application revision and this subsequent documentation checkpoint.
 
 Personal review, walkthrough and independent cancellation remain pending.

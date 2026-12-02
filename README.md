@@ -2,7 +2,7 @@
 
 Project 036 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI fictional storefront with a server-persisted cart, exact USD totals, stock validation and transactional simulated checkout backed by SQLite.
 
-Local implementation and verification passed: 81 backend tests, 47 frontend tests and eight real full-stack browser tests. Source publication and matching CI are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS.** The published application passed 81 backend tests, 47 frontend tests and eight real full-stack browser tests in matching CI. See the [verified release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending.
 
 ## Install and run
 

@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8036`. A fresh seed contains eight products across Desk e
 6. Observe that another cart can hold an item's last unit without reserving it. Checkout rechecks stock, and only one competing checkout succeeds.
 7. Keep all activity fictional. Simulated cancellation and stock restoration remain the independent unimplemented exercise.
 
-These workflows passed against the real API/database in eight browser tests. See [verification](verification.md) for measured results; source publication and matching CI remain pending.
+These workflows passed against the real API/database in eight browser tests. See [verification](verification.md) for measured results. The published application and matching CI passed; the [release checkpoint](release.md) records the immutable source revision.
 
 ## Screenshots
 
